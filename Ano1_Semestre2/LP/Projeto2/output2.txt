@@ -1,0 +1,33 @@
+Matriz de entrada
+0 0 0 
+0 1 0 
+2 -3 1 
+Nao eh matriz identidade
+Matriz diagonal
+0 0 0 
+0 1 0 
+0 0 1 
+Vector diagonal
+0 1 1 
+Matriz transposta
+0 0 2 
+0 1 -3 
+0 0 1 
+Soma dos elementos de cada linha: 0 1 0 
+Soma dos elementos de cada coluna: 2 -2 1 
+Soma dos elementos da diagonal: 2 
+Inserir um valor inteiro para multiplicar pela linha da matriz:
+2
+Inserir o indice da linha da matriz a multiplicar:
+2
+Matriz com a linha de indice 2 multiplicada por escalar 2
+0 0 0 
+0 1 0 
+4 -6 2 
+A linha com index 1 tem o valor max da soma das linhas
+O max da linha com indice 1 eh 1
+Matriz apos multiplicacao da linha com indice 1 por 10
+e restantes linhas a que foi subtraida a linha com indice 1
+0 -10 0 
+0 10 0 
+2 -13 1 

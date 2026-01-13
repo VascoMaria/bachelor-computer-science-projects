@@ -1,0 +1,18 @@
+Bem-vindo ao Magnaeats,
+
+Para correr o programa basta executar num terminal o seguinte comando:
+./bin/magnaeats
+
+Para compilar o programa basta executar num terminal o seguinte comando:
+make
+
+Os seguintes comandos estão disponíveis:
+request <cliente> <restaurante> <dish> – criar um pedido de encomenda ao restaurante restaurant, feito pelo cliente client, pedindo o prato dish;
+status <id> – consultar o estado do pedido especificado por id;
+stop – terminar a execução do sistema MagnaEats;
+help – mostrar as informações de ajuda sobre as opções anteriores.
+
+Trabalho realizado por:
+    Bruno Raimundo  nº 56322
+    Martim Paraíba  nº 56273
+    Vasco Maria     nº 56374

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu</title>
+<link rel="stylesheet" href="menuWhite.css">
+</head>
+<body>
+  
+    <div id="menu">
+        <div id = "Tempo">
+        </div>
+        <ul class = "barraOp">
+            <li>
+                <a href="quickcontrol.html">
+                    <input type="button" class = "quickButton">
+                </a>
+                
+            </li>
+        </ul>
+        <ul class = "mode">
+            <li> 
+                <a href="menu.html">
+                    <input type ="button" class = "modeButton">
+                </a>
+            </li>
+        </ul>
+    <div>
+</body>
+<script>
+function Horas(){
+    var data = new Date();
+    var horas = data.getHours();
+    var minutos = data.getMinutes();
+    var segundos = data.getSeconds();
+
+    var tempoDisplay = horas + ":" + minutos + ":" + segundos;
+    var tempo =window.document.getElementById('Tempo');
+    tempo.innerHTML = tempoDisplay;
+
+    if (segundos == 30){
+        window.alert("Está com sono, pare e descanse!");
+    }
+}
+setInterval(Horas,500);
+</script>
+
+
+</html>

@@ -1,0 +1,247 @@
+#control {
+    display: grid;
+    grid-template-columns: 384px 1536px;
+    grid-template-rows: 432px 548px 100px;
+}
+
+body{
+    background-color: rgb(30, 30,30);
+}
+
+li {
+    list-style-type: none;
+  }
+
+
+nav ul li {
+    position: relative;
+}
+
+nav h1 {
+    grid-column-start: 1;
+    grid-column-end:2 ;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    padding-top: 100px;
+    padding-left: 60px;
+    color: white;
+    font-size: 255%;
+
+}
+
+nav ul {
+    grid-column-start: 1;
+    grid-column-end:2 ;
+    grid-row-start: 2;
+    grid-row-end: 3;
+
+}
+
+#TireP-button{
+
+    position: absolute;
+    top: 100px;
+    width: 300px;
+    height: 60px;
+    background-image: url('tirepressureicon.jpg');
+
+}
+
+#SpeedL-button{
+    position: absolute;
+    top: 200px;
+    width: 300px;
+    height: 60px;
+    background-image: url('speedLimitl.jpg');
+}
+
+
+#EngineO-button{
+    position: absolute;
+    top: 300px;
+    width: 300px;
+    height: 60px;
+    background-image: url('Iconquickcontrol.jpg');
+}
+
+
+#AirC-button{
+    position: absolute;
+    top: 400px;
+    width: 300px;
+    height: 60px;
+    background-image: url('aircontroliconl.jpg');
+}
+
+main{
+    position: relative;
+    grid-column-start: 2;
+    grid-column-end:3 ;
+    grid-row-start: 1;
+    grid-row-end: 4;
+    padding-left: 450px;
+    padding-top: 100px;
+}
+
+#Back{
+    position: absolute;
+    top: 500px;
+    width: 100px;
+    height: 60px;
+    background-image: url('seta.jpg');
+}
+
+#AirC{
+    position: absolute;
+    top: 700px;
+    left: 850px;
+    color: white;
+}
+
+main div  {
+    position: absolute;
+    padding-top: 70px;
+    font-size: 200%;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: italic;
+}
+
+main div label{
+    padding-left: 90px;
+}
+
+
+#changeHW{
+    padding-bottom: 15px;
+}
+
+#changeNonCR{
+    padding-bottom: 15px;
+}
+
+#changeCR{
+    padding-bottom: 15px;
+}
+
+.counter-minus-HW{
+    border: none;
+    position: absolute;
+    bottom: 345px;
+    width: 50px;
+    height: 50px;
+    left: -90px;
+    background-image: url('setaBotaBaixo.png');
+    background-size: 49px;
+}
+
+.counter-plus-HW{
+    border: none;
+    position: absolute;
+    bottom: 345px;
+    width: 50px;
+    height: 50px;
+    left: 440px;
+    background-image: url('setaBotaCima.png');
+    background-size: 49px;
+    
+}
+
+.counter-minus-NonCR{
+    border: none;
+    position: absolute;
+    bottom: 185px;
+    width: 50px;
+    height: 50px;
+    left: -90px;
+    background-image: url('setaBotaBaixo.png');
+    background-size: 49px;
+}
+
+.counter-plus-NonCR{
+    border: none;
+    position: absolute;
+    bottom: 185px;
+    width: 50px;
+    height: 50px;
+    left: 440px;
+    background-image: url('setaBotaCima.png');
+    background-size: 49px;
+    
+}
+
+.counter-minus-CR{
+    border: none;
+    position: absolute;
+    bottom: 30px;
+    width: 50px;
+    height: 50px;
+    left: -90px;
+    background-image: url('setaBotaBaixo.png');
+    background-size: 49px;
+}
+
+.counter-plus-CR{
+    border: none;
+    position: absolute;
+    bottom: 30px;
+    width: 50px;
+    height: 50px;
+    left: 440px;
+    background-image: url('setaBotaCima.png');
+    background-size: 49px;
+    
+}
+
+.display-HW{
+    position: relative;
+    vertical-align: middle;
+}
+.counter-display-HW{
+    position: absolute;
+    background-color: white;
+    color: black;
+    bottom: -10px;
+    text-align: center;
+    width: 400px;
+    height: 60px;
+    font-size: 50px;
+}
+
+.display-NonCR{
+    position: relative;
+    vertical-align: middle;
+}
+.counter-display-NonCR{
+    position: absolute;
+    background-color: white;
+    color: black;
+    bottom: -10px;
+    text-align: center;
+    width: 400px;
+    height: 60px;
+    font-size: 50px;
+}
+
+.display-CR{
+    position: relative;
+    vertical-align: middle;
+}
+.counter-display-CR{
+    position: absolute;
+    background-color: white;
+    color: black;
+    bottom: -10px;
+    text-align: center;
+    width: 400px;
+    height: 60px;
+    font-size: 50px;
+}
+
+#carro{
+    position: absolute;
+    width: 500px;
+    height: 300px;
+    padding-top: 540px;
+    left: 360px;
+}

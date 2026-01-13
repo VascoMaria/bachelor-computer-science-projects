@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SpeedLimit</title>
+<link rel="stylesheet" href="speedL.css">
+</head>
+<body>
+
+
+<div id = "control">
+    <nav>
+        <h1>Quick Control</h1>
+        <ul>
+            <li>
+                <a href="quickcontrol.html">
+                    <input type = "button" id ="TireP-button" value = "Tire pressure">
+                </a>
+            </li>                 
+            <li>
+                <input type = "button" id ="SpeedL-button" value = "Speed limiter"> 
+            </li> 
+            <li> 
+                <a href="engineOil.html">
+                    <input type = "button" id ="EngineO-button"> 
+                </a>
+            </li>
+            <li>  
+                <a href="aircontrol.html">
+                    <input type = "button" id ="AirC-button" > 
+                </a>
+            </li>
+            <li>
+                <a href = "menu.html">
+                    <input type = "button" id ="Back"> 
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <div id = "SpeedL">
+            <p id = "changeHW">Change the speed on the highway</p>
+            <label >
+                <li class = "display-HW">
+                    <h1 class="counter-display-HW">120</h1>
+                </li>
+                
+                <li>
+                    <input type = "button" class="counter-minus-HW">  
+                </li>
+                <li>
+                    <input type = "button" class="counter-plus-HW"> 
+                </li>
+            </label>
+            <p id = "changeNonCR">Change the speed on the non-city roads</p>
+            <label >
+                <li class = "display-NonCR">
+                    <h1 class="counter-display-NonCR">90</h1>
+                </li>
+                
+                <li>
+                    <input type = "button" class="counter-minus-NonCR">  
+                </li>
+                <li>
+                    <input type = "button" class="counter-plus-NonCR"> 
+                </li>
+            </label>
+            <p id = "changeCR">Change the speed on the city roads</p>
+            <label >
+                <li class = "display-CR">
+                    <h1 class="counter-display-CR">50</h1>
+                </li>
+                
+                <li>
+                    <input type = "button" class="counter-minus-CR">  
+                </li>
+                <li>
+                    <input type = "button" class="counter-plus-CR"> 
+                </li>
+            </label>
+
+
+        </div>
+    </main>
+    <script src = "speedL.js"></script>
+</div>
+
+</body>
+</html>

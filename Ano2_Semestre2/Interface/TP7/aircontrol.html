@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Air Control</title>
+        <link rel="stylesheet" href="airCstyle.css">
+    </head>
+<body>
+    
+    
+    <div id = "control">
+        <nav>
+            <h1>Quick Control</h1>
+            <ul>
+                <li>
+                    <a href="quickcontrol.html">
+                        <input type = "button" id ="TireP-button" value = "Tire pressure">
+                    </a>
+                </li>                 
+                <li>
+                    <a href="speedLimit.html">
+                        <input type = "button" id ="SpeedL-button" value = "Speed limiter"> 
+                    </a>
+                </li> 
+                <li> 
+                    <a href="engineOil.html">
+                        <input type = "button" id ="EngineO-button"> 
+                    </a>
+                </li>
+                <li>  
+                    <input type = "button" id ="AirC-button" > 
+                </li>
+                <li>
+                    <a href = "menu.html">
+                        <input type = "button" id ="Back"> 
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <main>
+            
+            <div id = "AirC">
+                <label >
+                    <p>Change the temperature</p>
+                    
+                    <img src="temperatura.png" alt="AirTera" id ="tera" >
+                    
+                    <li class = "display">
+                        <h1 class="counter-display">20</h1>
+                    </li>
+                    
+                    <li>
+                        <input type = "button" class="counter-minus">  
+                    </li>
+                    <li>
+                        <input type = "button" class="counter-plus"> 
+                    </li>
+                    
+                </label> 
+                
+            </div>
+            
+        </main>
+    </div>
+    <script src="airControl.js"></script>
+</body>
+</html>
